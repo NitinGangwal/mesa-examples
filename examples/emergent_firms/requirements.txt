@@ -1,0 +1,5 @@
+git+https://github.com/mesa/mesa@main#egg=mesa
+numpy
+pandas
+fastapi
+uvicorn
